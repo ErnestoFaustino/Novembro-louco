@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        fat = 1
+        cont = 0
+        var valor = parseInt(prompt("Valor: "))
+        var op = prompt("1-Calcular o Factorial do número\n 2-Verificar se é par ou ìmpar\n 3-Verificar se é primo.")
+
+        switch(op){
+            case "1":
+                for(var i = 1 ; i <= valor ; i++){
+                    fat*=i
+                    
+                }
+                alert(fat)
+                break
+
+            case "2":
+                if(valor % 2 == 0) alert("Par")
+                else alert("Impar")
+
+                break
+
+            case "3":   
+                for(var i = 1 ; i <= valor ; i++){
+                    if(valor % i == 0) cont++
+                    
+                }
+
+                if(cont === 2) alert("Primo")
+                break
+            
+            default:
+                alert("Opcao errada")
+
+        
+        }
+    </script>
+</body>
+</html>

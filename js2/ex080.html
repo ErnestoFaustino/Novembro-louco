@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        var mostrar = ""
+        
+        var op = prompt("1-Triângulo\n 2-Losangos")
+        var tamanho = parseInt(prompt("Tamanho: "))
+
+        switch(op){
+            case "1":
+                for(var i = 1 ; i <= tamanho ; i++){
+                    mostrar+= "%".repeat(i+1) +"\n"
+                    
+                }
+                alert(mostrar)
+                break
+
+            case "2":
+                mostrar+= " ".repeat(tamanho-1) + "%".repeat(1)+"\n"
+                for(var i = 1 ; i <= tamanho ; i++){
+                    mostrar+= " ".repeat(tamanho-i) + "%".repeat(i+4)+"\n"
+                    
+                }
+                alert(mostrar+"\n"+mostrar)
+                break
+
+            
+            default:
+                alert("Opcao errada")
+
+        
+        }
+    </script>
+</body>
+</html>

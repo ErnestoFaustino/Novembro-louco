@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        mostrar = ""
+        var base = parseInt(prompt("base: "))
+
+        if(base>=5 && base <= 15){
+            for(var i = 1 ; i <= base ; i++){
+                if(i == 1){
+                    mostrar += "#".repeat(i)+"\n"
+
+                }else{
+                    mostrar += "#".repeat(i+1)+"\n"
+                }
+                
+            }
+        }
+        alert(mostrar)
+    </script>
+</body>
+</html>

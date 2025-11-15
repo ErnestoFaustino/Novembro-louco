@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <form action="">
+        <input type="date" id="datas">
+        <button id="btn">Ver por extenso</button>
+    </form>
+
+    <script>
+       
+        var botao = document.querySelector("#btn")
+
+        botao.addEventListener("click", () => {
+            var data = document.querySelector("#datas").value
+            var valor = new Date(data)
+            var mes = valor.toLocaleString("pt-BR", {month: "long"})
+            alert(`${valor.getDate()} de ${mes} de ${valor.getFullYear()}`)
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let vogais = ["A","E","I","O","U"]
+        let caracter 
+        let cont = 0
+        let qtdv = 0
+        let mostrar = ""
+
+        let string = prompt("palavra: ").toUpperCase()
+
+        let pali = string.split("").reverse().join("")
+        for(let i = 0 ; i < string.length ; i++){
+            if(string[i] != " "){
+                cont++
+
+            }
+            if(vogais.includes(string[i])){
+                qtdv++
+            }
+        }
+        
+        if(string.startsWith("UNI")){
+            var inicio = "Comeca com UNI"
+
+        }if(string.endsWith("RIO")){
+            var fim = "Termina com RIO"
+
+        }if(!string.startsWith("UNI")){
+            var inicio = "NAO comeca com UNI"
+
+        }if(!string.endsWith("RIO")){
+
+            fim = "Nao termina com RIO"
+        }if(pali === string.split().join("")){
+            var palin = "Palindromo"
+
+        }if(pali !== string.split().join("")){
+            var palin = "Nao é palindromo"
+        }
+
+        
+        mostrar+= `Numero de carecteres: ${cont}\n ${string.toUpperCase()}\n vogais ${qtdv} \n inicio ${inicio} fim ${fim}\n Numero de digitos (0, ${string.length})\n ${palin}
+        `
+        alert(mostrar)
+        
+    </script>
+</body>
+</html>

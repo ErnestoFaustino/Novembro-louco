@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        var op = prompt(" (+,-,/ ou * )")
+        var n1 = parseFloat(prompt("n1: "))
+        var n2 = parseFloat(prompt("N2: "))
+        res = 0.0
+        switch(op){
+            case "+":
+                res = n1+n2
+                break
+
+            case "-":
+                res = n1+-n2
+                break
+
+            case "/":
+                res = n1/n2
+                break
+
+            case "*":
+                res = n1*n2
+                break
+            
+            default:
+                alert("Essa opcao nao existe")
+        }
+        alert(res)
+    </script>
+</body>
+</html>

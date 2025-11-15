@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+
+        var contA = 0
+        var contR = 0
+        var mostrar = ""
+        var media
+
+        while(true){
+
+            matricula = prompt("matricula:  (9999)-pra parar")
+            n1 = parseFloat(prompt("n1: "))
+            n2 = parseFloat(prompt("n2: "))
+            n3 = parseFloat(prompt("n3: "))
+
+            if(matricula === "9999") break
+
+            media = ((2 * n1) +(3*n2) +(4*n3)) / 9
+
+            if(media >= 5){
+                mostrar+=`Matricula ${matricula} Media: ${media} Aprovado`
+                contA++
+            }
+            if(media < 5){
+                mostrar+=`Matricula ${matricula} Media: ${media} Aprovado`
+                contR++
+            }
+        }
+
+        alert(mostrar+`\n QTD Aprovados ${contA} QTD Reprovado: ${contR}`)
+    </script>
+</body>
+</html>

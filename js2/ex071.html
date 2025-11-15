@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        
+        var espaco = ""
+        var pali = prompt("Frase")
+        
+        for(var i = 0 ; i < pali.length ; i++){
+
+            if(pali[i] !== " ")  espaco += pali[i]
+        }
+
+        if(espaco.split("").join("").toUpperCase() === espaco.split("").reverse().join("").toUpperCase()){
+            
+            alert("Palindromo")
+
+        } else alert("Nao é palindromo!")
+    </script>
+</body>
+</html>

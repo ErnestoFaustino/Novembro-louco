@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+         var pessoa = []
+    for(var i = 0 ; i < 2 ;i++){
+
+        var nome = prompt("Nome: ")
+        var altura = parseFloat(prompt("Altura: "))
+        var peso = parseFloat(prompt("Peso: "))
+
+        pessoa.push({nome, altura, peso})
+    }
+
+    var maisPesada = pessoa[0].peso > pessoa[1].peso ? pessoa[0] : pessoa[1]
+    var maisAlta = pessoa[0].altura > pessoa[1].altura ? pessoa[0] : pessoa[1]
+
+    alert(`Mais pessada: ${maisPesada.nome} peso: ${maisPesada.peso}\n Mais alta: ${maisAlta.nome} altura: ${maisAlta.altura}`)
+
+
+    </script>
+</body>
+</html>

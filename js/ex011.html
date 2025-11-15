@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        const MAX = 100000;
+        const sumDiv = new Array(MAX + 1).fill(0);
+
+        for (let i = 1; i <= MAX / 2; i++) {
+            for (let j = i * 2; j <= MAX; j += i) {
+                sumDiv[j] += i;
+            }
+        }
+
+        const pares = [];
+
+
+        for (let a = 2; a <= MAX; a++) {
+            const b = sumDiv[a];
+            if (b > a && b <= MAX) {
+                if (sumDiv[b] === a) {
+                pares.push([a, b]);
+                }
+            }
+        }
+
+        alert("Pares amigáveis entre 1 e " + MAX + ":");
+        pares.forEach(p => alert(p[0] + " <-> " + p[1]));
+
+    </script>
+</body>
+</html>

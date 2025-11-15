@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        function numeroPorExtenso(n){
+            n=parseInt(n)
+
+            const unidades=["zero","um","dois","três","quatro","cinco","seis","sete","oito","nove"]
+
+            const dezVinte=["dez","onze","doze","treze","catorze","quinze","dezesseis","dezessete","dezoito","dezenove"]
+
+            const dezenas=["","dez","vinte","trinta","quarenta","cinquenta","sessenta","setenta","oitenta","noventa"]
+            
+            if(n>=10&&n<=19)
+                return dezVinte[n-10]
+
+            const d = Math.floor(n/10)
+            var u = n % 10
+            if(u===0)
+                return dezenas[d];
+            return `${dezenas[d]} e ${unidades[u]}`
+    
+    }
+    alert(numeroPorExtenso(38))
+    </script>
+</body>
+</html>

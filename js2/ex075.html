@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+       
+       var saida = []
+       var add = ""
+       var mostrar = ""
+
+       while(true){
+
+            var palavra = prompt("Palavra").toLowerCase()
+
+            add = `${palavra[0]} - ${palavra.slice(-1)}`
+            saida.push(add)
+
+            if(palavra[0] === "f") break
+       }
+
+       for(var i of saida) mostrar+=i+"\n"
+       alert(mostrar)
+    </script>
+</body>
+</html>

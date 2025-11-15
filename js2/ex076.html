@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        
+        function substituir(frase, antiga, nova){
+
+
+            frase = frase.replace(antiga, nova)
+            return frase
+        }
+
+        frase = prompt("frase: ")
+        antiga = prompt("antiga: ")
+        nova = prompt("nova: ")
+
+        alert(substituir(frase,antiga,nova))
+    </script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var profM = []
+        var profF = []
+        var salM = 0
+        var salF
+        
+        while(true){
+            var codigo = prompt("Digite o o codigo 99999 para parar: ")
+
+            if(codigo === "99999") break
+
+            var sexo = prompt("Sexo (M/F): ").toUpperCase()
+            var horas = parseInt(prompt("Horas/aula mensais: "))
+            var salBruto = horas * 30
+            
+            if(sexo === "M"){
+                var desconto =  salBruto*0.01
+                var salLiquido = salBruto - desconto
+                salM += salLiquido
+                profM.push(salLiquido)
+
+            }else{
+                var desconto =  salBruto*0.05
+                var salLiquido = salBruto - desconto
+                salF += salLiquido
+                profF.push(salLiquido)
+            } 
+        }
+
+        var mediaSalM = salM / profM.length
+        var mediaSalF = salF / profF.length
+        alert(`Media M: ${mediaSalM} \n Media F: ${mediaSalF}`)
+    </script>
+</body>
+</html>

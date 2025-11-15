@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+
+        var  soma = 0
+        var cont = 0
+        var mostrar = ""
+
+        for(var i = 1 ; i <= 10000 ; i++){
+            if(i % 5 === 0){
+                cont++
+                soma+=i
+                mostrar+= `${i}`
+            } 
+        }
+        alert(mostrar+`Percentual: ${(soma/cont)*100}`)
+    </script>
+</body>
+</html>

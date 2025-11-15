@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        var QPares = 0
+        var QImpares = 0
+       
+        while(true){
+            
+            var n =   parseInt(prompt("Valor: "))
+
+            if(n == 9999) break
+            
+            if(n % 2 === 0) QPares++
+            else  QImpares++
+
+        }
+        alert(`Pares: ${QPares} Impares: ${QImpares}`)
+    </script>
+    
+</body>
+</html>

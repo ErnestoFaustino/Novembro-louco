@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        var n = parseInt(prompt("N: "))
+        var cont = 0
+        mostrar = ""
+        for(var i = 1; i < n+1 ; i++){
+           if(i % 2 !=0){
+                cont++
+                mostrar+=i,", "
+           }
+        }
+        alert(`Primos: ${mostrar} \n divisao: ${cont}`)
+    </script>
+</body>
+</html>

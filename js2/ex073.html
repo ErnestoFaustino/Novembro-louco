@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        function Sobrenome(nome){
+            const partes=nome.trim().split(/\s+/)
+            return partes[partes.length-1]
+        
+        }
+        var nome = prompt("Nome: ")
+        alert(Sobrenome(nome))
+    </script>
+</body>
+</html>

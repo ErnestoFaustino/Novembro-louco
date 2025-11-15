@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+
+   
+        var salTodos = 0   
+        var contF = 0
+        var cont = 0
+        var maior = 0
+        var menor = 0
+
+        while(true){
+            var sal = parseFloat(prompt("Salario: "))
+            var idade = parseInt(prompt("Idade: "))
+            var sexo = prompt("Sexo (M/F)").toUpperCase()
+
+            if(idade < 0) break
+
+            salTodos+=sal
+            cont++
+
+            if(idade > maior) maior = idade
+            if(idade < menor) menor = idade
+
+            if(sexo === "F" && sal <= 100) contF++ 
+
+        }
+
+        alert(`Media salarial ${salTodos/cont} \n Maior idade: ${maior} menor: ${menor}\n qtd Salario ate 100.00 ${contF}`)
+        
+    </script>
+</body>
+</html>

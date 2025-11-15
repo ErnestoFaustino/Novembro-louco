@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        class Frases{
+            constructor(frase){
+                this.frase = frase
+            }
+
+            locPosicao(palavra){
+                var pos = this.frase.indexOf(palavra)
+
+                if(pos === -1) return "Palavra nao encontrada"
+
+                return pos
+            }
+        }
+
+        var frase = prompt("frase: ")
+        var palavra = prompt("Palavra que deseja  encontrar: ")
+
+        var obj = new Frases(frase)
+        alert(`posicao ${obj.locPosicao(palavra)}`)
+    </script>
+</body>
+</html>

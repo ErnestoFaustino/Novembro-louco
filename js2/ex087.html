@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+
+        mostrar = ""
+        var verbo = prompt("Verbo que termina com er")
+        var semER = verbo.slice(0, -2)
+
+        var conjugacoes = {
+            "Eu":semER+"o",
+            "Tu":semER+"es",
+            "Ele/Ela":semER+"e",
+            "Nós":semER+"emos",
+            "Vós":semER+"eis",
+            "Eles/Elas":semER+"em"
+        }
+
+        for(var i in conjugacoes){
+            mostrar+=`${i} ${conjugacoes[i]}\n`
+        }
+        alert(mostrar)
+    </script>
+</body>
+</html>

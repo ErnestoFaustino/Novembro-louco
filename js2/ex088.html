@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <input type="text" id="texto">
+
+    <script>
+        var text = document.querySelector("#texto")
+
+        text.addEventListener("input", function() {
+
+            vogais = ["a","e","i","o","u"]
+
+            if(vogais.includes(text)){
+                alert("Nao é perimitido vogais")
+            }
+        })
+    </script>
+</body>
+</html>

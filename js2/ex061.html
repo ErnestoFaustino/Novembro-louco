@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        var pessoas = 0
+        mostrar = ""
+        var predio = []
+        var andares = parseInt(prompt("Andares: "))
+        var entrou = parseInt(prompt("Entrou: "))
+        var saiu = parseInt(prompt("saiu: "))
+        predio.push({"entrou":entrou, "saiu": saiu})
+
+        for(var i = 0 ; i < andares ; i++){
+            pessoas+= predio[i].entrou - predio[i].saiu
+
+            if(pessoas > 15){
+                var excesso = pessoas - 15
+                mostrar+=`Andar${i+1} - EXCESSO DE PASSAGEIROS DEVEM SAIR: ${excesso}`
+           } 
+        }
+        mostrar+="\n Numeros de pessoas que vao desceR: 15"
+        alert(mostrar)
+    </script>
+</body>
+</html>

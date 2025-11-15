@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        /*
+            let posicao = lista.indexOf(nome)
+                if(posicao !== -1){
+                    lista.splice(posicao, 1)
+                    console.log(lista)
+                }
+        */
+        var ignorar = [ "e", "do", "da", "dos", "das","de","di", "du", "não", "são"]
+        var nomes = prompt("Nome: ").toLowerCase()
+        var nome = nomes.split()
+        console.log(nome)
+
+        for(var pal of nome){
+            console.log(pal)
+            if(ignorar.includes(pal)){
+                var posicao = nome.indexOf(pal)
+
+                if(posicao !== -1){
+                    nome.splice(posicao, 1)
+                }
+            }
+        }
+        console.log(nome.join(" "))
+        
+
+    </script>
+</body>
+</html>

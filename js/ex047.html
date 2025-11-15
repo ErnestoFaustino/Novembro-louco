@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        var alunos = []
+        for(var i = 0 ; i < 10 ; i++){
+            alunos.push(Math.floor(Math.random()*10)+1)
+        }
+        var totAlunos = alunos.length
+        var menos10 = alunos.filter(e => e < 10).length
+        var menos15 = alunos.filter(e => e >= 10 && e <= 15).length
+        var mais15 = alunos.filter(e => e > 15).length
+
+        alert8(`Menos de 10: ${(menos10/totAlunos)*100}\n Entre 10 e 15 ${(menos15/totAlunos)*100}\n Mais de 15 ${(mais15/totAlunos)*100}`)
+    </script>
+</body>
+</html>

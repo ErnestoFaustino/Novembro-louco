@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        var qtd = parseInt(prompt("QTD Funcionarios: "))
+        var soma = 0
+        var maior = 0
+        var menor = 0
+
+        for(var i = 1 ; i <= qtd ; i++){
+            var salario = parseFloat(prompt("Salario: "))
+            soma+=salario
+
+            if(salario > maior) maior = salario
+            if(salario < menor) menor = salario
+        }
+
+        alert(`Media Salarial: ${soma/qtd}\n Maior: ${maior} menor: ${menor}`)
+    </script>
+</body>
+</html>

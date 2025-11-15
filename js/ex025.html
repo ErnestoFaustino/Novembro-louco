@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        var mostrar = ""
+        var soma=0
+        var n = 0
+        var cont = 1
+        var contPos = 1
+        var contNeg = 1
+        var somaPos = 0
+        var somaNeg = 0
+
+        while(n !== 0 ){
+             
+            n = parseInt(prompt("Valor, digite 0 para terminar: "))
+            soma += n
+            cont++
+            if( n === 0){
+                break
+            } 
+            
+        
+            if(n>0){
+                somaPos+=n
+                contPos++
+                console.log(somaPos)
+
+            }if(n < 0){
+                somaNeg+=n
+                contNeg++
+                console.log(somaNeg)
+            }
+        }
+        alert(`Media dos valores: ${soma/cont}\n positivos : ${contPos} precentual ${(somaPos*contPos)/100} \n negativos: ${contNeg} percentual ${(contNeg*somaNeg)/100}`)
+    </script>
+</body>
+</html>

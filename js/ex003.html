@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        let X = parseFloat(prompt("X: "))
+        let Y = parseFloat(prompt("Y: "))
+        let Z = parseFloat(prompt("Z: "))
+
+       
+
+        if (X == Y && X == Z && Y == Z) { 
+
+            alert("Equilatero")
+        }
+                
+        else if((X==Y && X!=Z && Y!=Z) || (X==Z && X!=Y && Z!=Y) || (Y==Z && Y!=X && Z!=X)){    
+                
+            alert("Isósceles")
+        }         
+        else { 
+
+            alert("Escaleno")
+        }
+
+    </script>
+</body>
+</html>

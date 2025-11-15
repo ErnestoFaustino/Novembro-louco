@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <script>
+        let mostrar = ""
+        let popA = 80000
+        let popB = 200000
+        const rateA = 0.03
+        const rateB = 0.015
+
+        let anos = 0;
+            while (popA < popB) {
+            popA = popA * (1 + rateA)
+            popB = popB * (1 + rateB)
+            anos++
+        }
+
+        mostrar+=`Anos necessários: ${anos}`
+        mostrar+=`População A após ${anos} anos: ${Math.round(popA)}`
+        mostrar+=`População B após ${anos} anos: ${Math.round(popB)}`
+        alert(mostrar)
+
+     </script>
+</body>
+</html>

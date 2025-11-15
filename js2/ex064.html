@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        var diaria = parseInt(prompt("Diaria: "))
+        var nome = prompt("Nome: ")
+        var  taxa = 0
+
+        if(diaria < 15) taxa = 4
+        else if(diaria === 15) taxa = 3.60
+        else taxa = 3
+
+        var totalClientes = (50 + taxa)*diaria
+        alert(`Nome: ${nome} total pago: ${totalClientes}`)
+    </script>
+</body>
+</html>
